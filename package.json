@@ -1,0 +1,17 @@
+{
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7"
+  },
+  "scripts": {
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "server/**/*.{ts,js}": [
+      "npm run lint --prefix server"
+    ],
+    "client/**/*.{ts,tsx}": [
+      "npm run lint --prefix client"
+    ]
+  }
+}
